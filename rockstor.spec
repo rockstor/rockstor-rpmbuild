@@ -1,10 +1,10 @@
 Name: rockstor
-Version: 5.5.5
+Version: 5.5.6
 Release: 0
 Summary: Btrfs Network Attached Storage (NAS) Appliance.
 Group: Productivity/Networking/File-Sharing
 
-%define jslibs_version 5.5.5
+%define jslibs_version 5.5.6
 # Enable source fetch - when default disabled, source dir is /usr/src/packages/SOURCES
 %undefine _disable_source_fetch
 
@@ -516,6 +516,22 @@ exit 0
 # https://en.opensuse.org/openSUSE:Creating_a_changes_file_(RPM)
 # https://github.com/openSUSE/obs-build/blob/master/changelog2spec
 %changelog
+* Sat Dec 05 2026 The Rockstor Project <support@rockstor.com> - 5.5.6-0
+-Bump version to a 5.5.6 base #3205 @phillxnet 
+-Remove pincard password reset mechanism #3199 @phillxnet 
+-Update IP validation method to allow for Netmask/CIDR notation in NFS client definition #2978 @Hooverdan96 @FroggyFlox 
+-Forget Pool feature #3072 @phillxnet 
+-Low level NFS, SMB, and Task refactoring #3191 @phillxnet 
+-rpcbind.service triggered by rpcbind.socket #3187 @phillxnet 
+-Drop showmigrations oauth2_provider logging #3189 @phillxnet 
+-SFTP: Redundant subvol mounts for visible snaps #3179 @phillxnet 
+-Share & Snap del: Unable to destroy quota group #3174 @phillxnet 
+-Config restore JSON Decode Error #3175 @phillxnet 
+-Align Leap 16 SSH config layout with Slowroll & TW #3160 @phillxnet 
+-Address py3.13 syntax warnings #3136 @Hooverdan96 
+-Inadvertent Share mount point stat during bootstrap & import #3162 @phillxnet @Hooverdan96  
+-Upgrade Huey to 3.3.1 #3163 @phillxnet 
+-Fix sftp chroot environment #2973 @Hooverdan96 
 * Mon Jul 06 2026 The Rockstor Project <support@rockstor.com> - 5.5.5-0
 -Bump version to a 5.5.5 base #3157 @phillxnet 
 -Replication: missing slash in snapshot path #3147 @Hooverdan96 @phillxnet 
